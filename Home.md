@@ -1,4 +1,5 @@
-About the project
+About the project:
+
 There are four main classes:
 
 Monom class - Represents a simple "Monom" of form ax^b, where a is a real number and b
@@ -13,4 +14,4 @@ Operations in our class: Plus (+), Mult (*), Div (/), Max, Min, Comp (f(g(x))), 
 
 Functions_GUI - This class reads a file of functions and makes them a drawing of functions in a graph.
 
-![ss](https://user-images.githubusercontent.com/46107190/70540950-cb563b00-1b6e-11ea-9bcc-70fc70a271ad.png)
+![image](https://user-images.githubusercontent.com/46107190/70541742-4835e480-1b70-11ea-9ceb-09f549937709.png)
