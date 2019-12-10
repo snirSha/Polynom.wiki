@@ -43,14 +43,5 @@ returns the value of x that make the Polynom cross it
 *toString() – the print function
 
 *remove_Zeroes() – removes monoms that equals to zero
-Sources:
-*https://en.wikipedia.org/wiki/Riemann_integral
 
-*https://docs.oracle.com/javase/7/docs/api/java/util/Iterator.html
-
-*https://www.geeksforgeeks.org
-
-*https://stackoverflow.com
-
-*https://github.com https://www.java-forums.org
 
